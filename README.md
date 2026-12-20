@@ -13,7 +13,7 @@ This project brings the classic **Diamond Rush Java mobile game experience to mo
 
 Open the game in your browser and start playing:
 
-**[▶ PLAY DIAMOND RUSH](./DiamondRush.html)**
+**[▶ PLAY DIAMOND RUSH](https://hisandeepkumar.github.io/Diamond_Rush/)**
 
 No separate installation is required. The game is bundled into a single HTML file.
 
